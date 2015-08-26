@@ -44,4 +44,10 @@ To do so update the .nuspec description file and publish it.
 Do not forget to commit and tag the published version repository.
 
 # Important points
+## Naming conventions
 Source jar (${NAME}.jar), target dll (${NAME}.dll) and nuget packaged file (lib/${NAME}.dll) should have the same name. If this rules is not followed visual studio is not able to identify assemblies at runtime.
+
+## NuGet dependencies to IKVM
+Each component build with ikvm and publish to NuGet should declare as a dependency the *exact* IKVM version which was used to build it (you should not allow a minimal version number).
+
+For example if I use IKVM v7.2.4630.5 to build a component I will add `<dependency id="IKVM" version="[7.2.4630.5]" />` to my dependencies (the brackets are important).
