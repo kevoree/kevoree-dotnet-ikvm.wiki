@@ -42,3 +42,6 @@ The -reference part if optional if not needed.
 Once compiled using ikvm the component can be publish to NuGet.
 To do so update the .nuspec description file and publish it.
 Do not forget to commit and tag the published version repository.
+
+# Important points
+Source jar (${NAME}.jar), target dll (${NAME}.dll) and nuget packaged file (lib/${NAME}.dll) should have the same name. If this rules is not followed visual studio is not able to identify assemblies at runtime.
