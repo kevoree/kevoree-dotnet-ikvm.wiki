@@ -31,7 +31,7 @@ Once the jar is build, the next step is to convert it into a dll.
 To do so you ikvm must be installed : http://sourceforge.net/p/ikvm/wiki/Installation/
 
 To command to convert a jar to a dll is : 
-    ikvmc -target:library -reference:dependency-from-java.dll target.jar
+    `ikvmc -target:library -reference:dependency-from-java.dll target.jar`
 
 The -reference part if optional if not needed.
 
